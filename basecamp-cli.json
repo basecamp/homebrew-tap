@@ -1,19 +1,19 @@
 {
-    "version": "0.30.0",
+    "version": "0.31.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/basecamp/basecamp-cli/releases/download/v0.30.0/basecamp_0.30.0_windows_amd64.zip",
+            "url": "https://github.com/basecamp/basecamp-cli/releases/download/v0.31.0/basecamp_0.31.0_windows_amd64.zip",
             "bin": [
                 "basecamp.exe"
             ],
-            "hash": "d0f15f8ab0ef8ad7aab4203d173ce6505073d10488fece5a4927c29bf4cd1cff"
+            "hash": "1904f5a57af38fb280e588a7388a59ec4e4bcf34cb6166a098b2d90ba7218c99"
         },
         "arm64": {
-            "url": "https://github.com/basecamp/basecamp-cli/releases/download/v0.30.0/basecamp_0.30.0_windows_arm64.zip",
+            "url": "https://github.com/basecamp/basecamp-cli/releases/download/v0.31.0/basecamp_0.31.0_windows_arm64.zip",
             "bin": [
                 "basecamp.exe"
             ],
-            "hash": "4b0689745d49a6d2cb901b66f9e420d22724cfde6de21c42fcf51f3c2f882633"
+            "hash": "340eb6ca599aba8a88dfb4203391bf951493bd7f76ebd87d2762523d6168efcb"
         }
     },
     "homepage": "https://github.com/basecamp/basecamp-cli",
